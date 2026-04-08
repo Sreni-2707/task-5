@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>BrightWave Technologies</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0
+        }
+
+        header {
+            background: #004aad;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            font-size: 30px
+        }
+
+        .hero {
+            position: relative;
+            text-align: center;
+            color: white
+        }
+
+        .hero img {
+            width: 100%;
+            height: 400px;
+            object-fit: cover
+        }
+
+        .hero-text {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            font-size: 40px;
+            background: rgba(0, 0, 0, 0.5);
+            padding: 20px
+        }
+
+        .about {
+            padding: 40px;
+            text-align: center;
+            font-size: 18px
+        }
+
+        .image-track {
+            overflow: hidden;
+            white-space: nowrap;
+            background: #f2f2f2;
+            padding: 20px
+        }
+
+        .track img {
+            width: 220px;
+            height: 150px;
+            margin: 10px;
+            border-radius: 10px
+        }
+
+        .box-container {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+            padding: 40px
+        }
+
+        .box {
+            width: 300px;
+            border: 2px solid black;
+            padding: 20px;
+            border-radius: 10px
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            padding: 30px
+        }
+    </style>
+
+</head>
+
+<body>
+
+    <header>BrightWave Technologies</header>
+
+    <div class="hero">
+        <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d">
+        <div class="hero-text">Digital Innovation</div>
+    </div>
+
+    <div class="about">
+        <h2>About Company</h2>
+        <p>
+            BrightWave Technologies develops powerful cloud platforms and enterprise
+            software helping companies accelerate digital transformation.
+        </p>
+    </div>
+
+    <div class="image-track">
+        <div class="track" id="track">
+
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d">
+            <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4">
+            <img src="https://images.unsplash.com/photo-1507209696998-3c532be9b2b5">
+            <img src="https://images.unsplash.com/photo-1492724441997-5dc865305da7">
+
+        </div>
+    </div>
+
+    <div class="box-container">
+
+        <div class="box">
+            <h3>Company Details</h3>
+            Founded: 2018<br>
+            Employees: 350<br>
+            Industry: Cloud Technology
+        </div>
+
+        <div class="box">
+            <h3>Company Directors</h3>
+            CEO: Daniel Roberts<br>
+            CTO: Sarah Wilson
+        </div>
+
+    </div>
+
+    <footer>
+
+        <div>
+            Name: Meghana<br>
+            Contact: 9876543210<br>
+            Email: example@gmail.com<br>
+            LinkedIn: linkedin.com<br>
+            GitHub: github.com
+        </div>
+
+        <div>
+            Street: Main Street<br>
+            Town: Vijayawada<br>
+            District: Krishna<br>
+            State: Andhra Pradesh<br>
+            Country: India
+        </div>
+
+    </footer>
+
+    <script>
+        let track = document.getElementById("track")
+        let position = 0
+        let direction = 1
+
+        function move() {
+            position += direction
+            track.style.transform = "translateX(" + position + "px)"
+            if (position > 200 || position < -200) { direction *= -1 }
+        }
+
+        setInterval(move, 30)
+    </script>
+
+</body>
+
+</html>
